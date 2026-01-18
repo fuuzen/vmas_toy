@@ -2,6 +2,8 @@
 
 本项目实现了三种多智能体强化学习算法（CPPO、MAPPO、IPPO）并在 VMAS 的 Transport 场景上进行训练和评估。
 
+还包含了阅读 VMAS 源代码的关键步骤注释。
+
 ## 快速开始
 
 ### 安装依赖
@@ -72,6 +74,7 @@ marl/
 ├── visualize.py             # 可视化工具
 ├── run_all.sh               # 批量训练脚本
 ├── run_scaling_experiments.sh  # Agent数量扩展实验
+├── VMAS.md                  # VMAS 源代码的关键步骤注释
 └── README.md                # 本文件
 ```
 
