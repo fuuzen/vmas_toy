@@ -1,0 +1,9 @@
+__pycache__
+.vscode
+.venv
+*.lock
+
+logs
+plots
+paper
+report
